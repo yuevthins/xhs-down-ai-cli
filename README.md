@@ -15,6 +15,12 @@ The core scripts can download:
 - author profile note lists and batch note media
 - author profile cover images only, with `manifest.json` evidence
 
+## Rebuild brief
+
+This first release is intentionally a working package, not the final lightweight architecture. If you want to ask ChatGPT or another agent to rebuild a simpler v2, start with:
+
+- `docs/CHATGPT_REBUILD_BRIEF.md`
+
 ## Quick install
 
 ### Codex
