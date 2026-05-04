@@ -1,0 +1,14 @@
+description = "Download cover images from a Xiaohongshu author profile"
+prompt = '''
+Download profile cover images using the bundled script:
+
+python3 ${extensionPath}/scripts/xhs_profile_covers.py "$ARGUMENTS"
+
+After execution, report:
+- output directory
+- manifest.json path
+- collectedCount
+- downloadedCount
+- failedCount
+- whether the browser session was used
+'''

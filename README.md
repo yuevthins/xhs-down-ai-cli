@@ -21,6 +21,12 @@ This first release is intentionally a working package, not the final lightweight
 
 - `docs/CHATGPT_REBUILD_BRIEF.md`
 
+For upload-ready handoff material, use:
+
+- `handoff/chatgpt-rebuild-pack/`
+- `dist/xhs-down-ai-cli-chatgpt-rebuild-pack.zip`
+- `dist/SHA256SUMS`
+
 ## Quick install
 
 ### Codex

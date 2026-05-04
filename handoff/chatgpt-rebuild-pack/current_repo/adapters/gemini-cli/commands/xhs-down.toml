@@ -1,0 +1,12 @@
+description = "Download Xiaohongshu note media or author notes"
+prompt = '''
+Use the bundled downloader scripts.
+
+For a single note URL:
+python3 ${extensionPath}/scripts/xhs_download.py "$ARGUMENTS"
+
+For an author/profile URL:
+python3 ${extensionPath}/scripts/xhs_author.py "$ARGUMENTS"
+
+Report actual output evidence and do not claim completion without files or metadata.
+'''
