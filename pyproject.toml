@@ -1,0 +1,10 @@
+[project]
+name = "xhs-down-ai-cli"
+version = "1.0.0"
+description = "Xiaohongshu downloader skill and CLI adapters for AI coding agents"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = ["requests>=2.31"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

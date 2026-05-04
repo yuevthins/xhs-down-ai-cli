@@ -1,0 +1,4 @@
+interface:
+  display_name: "XHS Down"
+  short_description: "Download Xiaohongshu notes and creator posts"
+  default_prompt: "Use $xhs-down to download these Xiaohongshu notes or collect all posts from this creator profile."
